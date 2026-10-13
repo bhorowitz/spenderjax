@@ -1,0 +1,7 @@
+# Versions known to work (Python 3.12); older/newer releases may also work.
+jax==0.9.0
+flax==0.12.3
+optax==0.2.6
+numpy==2.3.5
+astropy==7.2.0
+matplotlib==3.10.8

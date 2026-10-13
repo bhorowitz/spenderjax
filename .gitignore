@@ -1,0 +1,24 @@
+# OS / editor / Python caches
+.DS_Store
+__pycache__/
+*.pyc
+.virtual_documents/
+.ipynb_checkpoints/
+
+# LATIS data is downloaded separately
+latis_v1.0/
+
+# External code checked out separately
+SpenderQ/
+
+# Run outputs
+examples/
+agent_examples/**/*.png
+agent_examples/**/*.npy
+agent_examples/**/*.npz
+recovery/plots/
+*.npy
+*.npz
+
+# Papers
+*.pdf
