@@ -1,5 +1,25 @@
 # Recovery Analysis
 
+(Some of this might be out of date in terms of file formats, not checked as of the October commit)
+
+Single-command full pipeline (SpenderJAX fit → synthetic injections → train/apply classifier → CCDF/dN/dX):
+
+```bash
+recovery/run_full_latis_pipeline.sh
+```
+
+Use a config file override:
+
+```bash
+recovery/run_full_latis_pipeline.sh --config recovery/full_pipeline_config.example.env
+```
+
+Enable optional LATIS injection-recovery:
+
+```bash
+recovery/run_full_latis_pipeline.sh --config recovery/full_pipeline_config.example.env --with-injection-recovery
+```
+
 Initial analysis entry point:
 
 ```bash

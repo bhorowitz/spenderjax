@@ -633,7 +633,7 @@ def main() -> int:
     )
     parser.add_argument("--disable-quality-filter", action="store_true", help="Disable post-fit quality veto.")
     parser.add_argument("--quality-window-half-aa", type=float, default=35.0)
-    parser.add_argument("--quality-min-dchi2", type=float, default=10.0)
+    parser.add_argument("--quality-min-dchi2", type=float, default=4.0)
     parser.add_argument("--quality-min-corr", type=float, default=0.12)
     parser.add_argument("--quality-min-ew-aa", type=float, default=0.8)
     parser.add_argument("--quality-min-ew-model-frac", type=float, default=0.35)
